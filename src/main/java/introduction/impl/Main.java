@@ -1,3 +1,6 @@
+package introduction.impl;
+
+import introduction.app.*; // Estado, Tarea, GestorTareas
 import java.util.InputMismatchException;
 import java.util.List;
 import java.util.Scanner;
@@ -87,4 +90,3 @@ public class Main {
         System.out.println();
     }
 }
-2

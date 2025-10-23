@@ -1,3 +1,5 @@
+package introduction.app;
+
 import java.util.Objects;
 
 /** Representa una tarea personal con descripción y estado. */

@@ -1,3 +1,5 @@
+package introduction.app;
+
 public enum Estado {
     PENDIENTE, COMPLETADA;
 
